@@ -11,5 +11,5 @@ New newsletters need to be included in the club's *[web archive](https://drive.g
 
 **Committing the changes will start a background process to update the pages for the website, publish them, and make them available to the public.**
 
-
+**Action** history can be viewed by clicking the "actions" button along the top menu.
 
